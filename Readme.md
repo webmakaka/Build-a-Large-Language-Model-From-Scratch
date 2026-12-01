@@ -83,7 +83,13 @@ $ pip install uv
 $ uv venv --python=python3.12
 $ source .venv/bin/activate
 $ uv pip install -r requirements.txt
-$ uv run jupyter lab
+```
+
+<br/>
+
+```shell
+// $ uv run jupyter lab
+$ code .
 ```
 
 <br/>
