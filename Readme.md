@@ -1,6 +1,6 @@
 # [Книга][Рашка С.] Строим LLM с нуля [RUS, 2025]
 
-<img src="./img/Build-a-Large-Language-Model-From-Scratch.jpg" alt="Строим LLM с нуля" height="256px" align="right">
+<img src="./img/Build-a-Large-Language-Model-From-Scratch.jpg" alt="Строим LLM с нуля" height="512px" align="right">
 
 <br/>
 
