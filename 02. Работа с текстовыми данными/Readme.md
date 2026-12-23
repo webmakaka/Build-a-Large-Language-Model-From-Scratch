@@ -1,4 +1,4 @@
-# Глава 2: Работа с текстовыми данными
+# 02: Работа с текстовыми данными
 
 [![Link to the video](https://img.youtube.com/vi/341Rb8fJxY0/0.jpg)](https://www.youtube.com/watch?v=341Rb8fJxY0)
 
