@@ -132,7 +132,8 @@ $ nvidia-smi
 <br/>
 
 ```shell
-+ opencode + Deepseek
+// OpenCode и модель Deepseek v4.1:Flash
+$ curl -fsSL https://opencode.ai/v2/install | bash
 ```
 
 
