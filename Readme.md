@@ -131,6 +131,13 @@ $ nvidia-smi
 
 <br/>
 
+```shell
++ opencode + Deepseek
+```
+
+
+<br/>
+
 ## Продолжение:
 
 [[Книга][Рашка С.] Создание модели с возможностью логического рассуждения (с нуля) [ENG, 2026]](https://github.com/webmakaka/Build-a-Reasoning-Model-From-Scratch)
