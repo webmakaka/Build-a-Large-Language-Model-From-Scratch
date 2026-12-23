@@ -106,6 +106,14 @@ CUDA доступна: True
 
 <br/>
 
+```
+# Расширения VS Code для работы с Jupyter Notebook
+$ code --install-extension ms-python.python
+$ code --install-extension ms-toolsai.jupyter
+```
+
+<br/>
+
 ```shell
 // Так не буду запускать
 // $ uv run jupyter lab
