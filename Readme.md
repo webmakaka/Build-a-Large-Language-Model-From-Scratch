@@ -72,8 +72,15 @@ https://github.com/rasbt/LLMs-from-scratch
 <br/>
 
 ```shell
-$ mkdir -p ~/projects/dev/ml/llm
-$ cd ~/projects/dev/ml/llm
+// Эта команда устанавливает uv
+$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+<br/>
+
+```shell
+$ mkdir -p ~/projects/dev/llm
+$ cd ~/projects/dev/llm
 $ git clone https://github.com/webmakaka/Build-a-Large-Language-Model-From-Scratch
 $ cd Build-a-Large-Language-Model-From-Scratch/
 ```
@@ -81,17 +88,37 @@ $ cd Build-a-Large-Language-Model-From-Scratch/
 <br/>
 
 ```shell
-$ pip install uv
-$ uv venv --python=python3.12
-$ source .venv/bin/activate
+$ uv venv --python 3.12
 $ uv pip install -r requirements.txt
 ```
 
 <br/>
 
 ```shell
+// Проверка доступности CUDA
+$ uv run python -c "import torch; print('CUDA доступна:', torch.cuda.is_available()); print('Видеокарта:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'не найдена')"
+```
+
+```
+CUDA доступна: True
+Видеокарта: NVIDIA GeForce GTX 1650
+```
+
+<br/>
+
+```shell
+// Так не буду запускать
 // $ uv run jupyter lab
+
+// Буду так
 $ code .
+```
+
+<br/>
+
+```shell
+// Инфа по загрузке видео карты
+$ nvidia-smi
 ```
 
 <br/>
